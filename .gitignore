@@ -1,0 +1,14 @@
+# Claude Code internal files
+.claude/
+
+# Temporary/processing files
+.tmp/
+
+# Credentials
+.env
+credentials.json
+token.json
+
+# OS files
+.DS_Store
+Thumbs.db
